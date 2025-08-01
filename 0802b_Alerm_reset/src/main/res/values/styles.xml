@@ -1,0 +1,35 @@
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+
+    <style name="MyDatePicker" parent="@style/Widget.MaterialComponents.MaterialCalendar.Day.Selected">
+<!--    <style name="MyDatePicker" parent="Theme.CH08Thread">-->
+        <item name="android:textColorPrimary">@color/Red</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textSize">@dimen/fontsize</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:textColor">@color/Aqua</item>
+    </style>
+
+    <style name="MyTimePicker" parent="@style/MyDatePicker">
+        <item name="android:textColorPrimary">@color/Blue</item>
+<!--        .................繼承後 可再微調.................................. -->
+<!--        <item name="android:layout_width">0dp</item>-->
+<!--        <item name="android:layout_weight">1</item>-->
+<!--        <item name="android:layout_gravity">center</item>-->
+<!--        <item name="android:layout_height">wrap_content</item>-->
+<!--        <item name="android:textSize">22sp</item>-->
+<!--        <item name="android:textAlignment">center</item>-->
+<!--        <item name="android:textStyle">bold</item>-->
+    </style>
+</resources>

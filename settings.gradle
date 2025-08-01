@@ -1,0 +1,19 @@
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        jcenter() // Warning: this repository is going to shut down soon
+    }
+}
+rootProject.name = "CH08-Thread"
+
+include ':0806_SideMenuDrawer'
+include ':0805_SeekbarandRatingbar'
+include ':0804_Handler(Image)'
+include ':0803a_Progressbar_Button'
+include ':0803_ProgressBar'
+include ':0802b_Alerm_reset'
+include ':0802a_Alerm'
+include ':0802_Timer'
+include ':0801_DateTimePicker'

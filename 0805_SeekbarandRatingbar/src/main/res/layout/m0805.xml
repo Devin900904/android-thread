@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/Silver"
+    android:padding="@dimen/pa01">
+    <!--        style="@style/Widget.AppCompat.SeekBar.Discrete"-->
+    <SeekBar
+        android:id="@+id/m0805_seekBar"
+        style="@android:style/Widget.SeekBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:max="100"
+        android:progress="35" />
+
+    <TextView
+        android:id="@+id/m0805_t001"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_below="@+id/m0805_seekBar"
+        android:text="@string/m0805_SeekBar"
+        android:textColor="@color/Navy"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <RatingBar
+        android:id="@+id/m0805_ratBar"
+        style="@android:style/Widget.RatingBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/m0805_t001"
+        android:layout_alignParentStart="true"
+        android:layout_marginTop="50dp"
+        android:animationResolution="@android:integer/config_longAnimTime"
+        android:isIndicator="false"
+        android:max="100"
+        android:numStars="5"
+        android:progress="45"
+        android:rating="2.5"
+        android:stepSize="0.5"
+        android:theme="@style/RatingBar" />
+
+    <TextView
+        android:id="@+id/m0805_Rat01"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_below="@+id/m0805_ratBar"
+        android:text="@string/m0805_RatBar1"
+        android:textColor="@color/Navy"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/m0805_Rat02"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_below="@+id/m0805_Rat01"
+        android:layout_marginTop="20dp"
+        android:text="@string/m0805_RatBar2"
+        android:textColor="@color/Navy"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/m0805_b001"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_alignParentStart="true"
+        android:layout_below="@+id/m0805_Rat02"
+        android:layout_centerVertical="true"
+        android:layout_marginTop="20dp"
+        android:background="@color/Red"
+        android:text="@string/m0805_b001"
+        android:textColor="@color/Black"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/m0805_b002"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_alignTop="@+id/m0805_b001"
+        android:layout_marginStart="@dimen/Margins"
+        android:layout_toEndOf="@+id/m0805_b001"
+        android:background="@color/Yellow"
+        android:text="@string/m0805_b002"
+        android:textColor="@color/Blue"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+
+    <TextView
+        android:id="@+id/myname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:text="@string/myname"
+        android:textColor="@color/Blue"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+
+</RelativeLayout>

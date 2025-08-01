@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/Teal"
+    android:padding="@dimen/Margins">
+
+    <TextView
+        android:id="@+id/m0802_ans01"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:background="@color/Aqua"
+        android:text="@string/m0802_ans01"
+        android:textColor="@color/Blue"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <DatePicker
+        android:id="@+id/m0802_date01"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/m0802_ans01"
+        android:layout_alignParentStart="true"
+        android:layout_marginTop="@dimen/Margins"
+        android:background="@color/Yellow"
+        android:calendarTextColor="@color/Blue"
+        android:calendarViewShown="false"
+        android:datePickerMode="spinner"
+        android:spinnersShown="true"
+        android:splitMotionEvents="true"
+        android:theme="@style/MyDatePicker"
+        android:visibility="visible" />
+
+    <TimePicker
+        android:id="@+id/m0802_time01"
+        android:layout_width="match_parent"
+        android:layout_height="190dp"
+        android:layout_below="@+id/m0802_date01"
+        android:layout_alignStart="@+id/m0802_date01"
+        android:layout_marginTop="@dimen/Margins"
+        android:background="@color/Yellow"
+        android:theme="@style/MyTimePicker"
+        android:timePickerMode="spinner" />
+
+    <Button
+        android:id="@+id/m0802_b001"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_below="@+id/m0802_time01"
+        android:layout_alignStart="@+id/m0802_time01"
+        android:layout_marginTop="10dp"
+        android:background="@color/Yellow"
+        android:text="@string/btnOK"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="10dp"
+        android:layout_marginBottom="5dp">
+
+        <TextView
+            android:id="@+id/m0802_t001"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginStart="20dp"
+            android:text="@string/m0802_play"
+            android:textColor="@color/Aqua"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/m0802_timer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/pa01"
+            android:layout_marginEnd="@dimen/pa01"
+            android:background="@color/Yellow"
+            android:gravity="center"
+            android:text="@string/timer"
+            android:textColor="@color/Red"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/myname"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="@string/myname"
+            android:textColor="@color/Aqua"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </TableRow>
+
+
+</RelativeLayout>

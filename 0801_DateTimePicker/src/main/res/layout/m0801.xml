@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/RelativeLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/Teal"
+    android:padding="@dimen/Spacing">
+
+
+    <TextView
+        android:id="@+id/m0801_t001"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:background="@color/Aqua"
+        android:text="@string/result"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        android:textColor="@color/Blue"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <DatePicker
+        android:id="@+id/m0801_date01"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/m0801_t001"
+        android:layout_alignParentStart="true"
+        android:layout_marginTop="@dimen/Margins"
+        android:background="@color/Yellow"
+        android:calendarTextColor="@color/Blue"
+        android:calendarViewShown="false"
+        android:datePickerMode="spinner"
+        android:spinnersShown="true"
+        android:splitMotionEvents="true"
+        android:theme="@style/MyDatePicker"
+        android:visibility="visible" />
+
+    <TimePicker
+        android:id="@+id/m0801_time01"
+        android:layout_width="match_parent"
+        android:layout_height="190dp"
+        android:layout_below="@+id/m0801_date01"
+        android:layout_alignStart="@+id/m0801_date01"
+        android:layout_marginTop="@dimen/Margins"
+        android:background="@color/Yellow"
+        android:theme="@style/MyTimePicker"
+        android:timePickerMode="spinner" />
+
+
+    <Button
+        android:id="@+id/m0801_b001"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/myname"
+        android:layout_alignParentStart="true"
+        android:background="@android:drawable/btn_default"
+        android:onClick="m0801_b001"
+        android:text="@string/promptBtnOK"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/myname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:text="@string/myname"
+        android:textAlignment="center"
+        android:textColor="@color/Blue"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+</RelativeLayout>
